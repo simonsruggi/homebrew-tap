@@ -1,6 +1,6 @@
 cask "stockdock" do
-  version "1.14.8"
-  sha256 "eeeb55eb45db49c6cca1dbe383006d4045d9cfb68dc92ff04b587fa12028fd0d"
+  version "1.15.0"
+  sha256 "a9971e4b56db652208af3e08bca310ef0f4aa00ae347643d2cc6cacbe2fb9b05"
 
   url "https://github.com/simonsruggi/StockDock/releases/download/v#{version}/StockDock.zip"
   name "StockDock"
