@@ -1,6 +1,6 @@
 cask "ramdock" do
-  version "1.1.0"
-  sha256 "704dc2ad3699439f619c1c34ac14adca5c07b8d7db7c2eb966b44fc45b730804"
+  version "1.1.1"
+  sha256 "31c572ef3d9c1ceaa50dbf003f7d0b49ac9e32364e688dfe01372944d53263bb"
 
   url "https://github.com/simonsruggi/RamDock/releases/download/v#{version}/RamDock.zip"
   name "RamDock"
