@@ -1,6 +1,6 @@
 cask "mrrdock" do
-  version "1.2.0"
-  sha256 "1192b3954d3a94a1433cf2480274506821a7bd5ac3ee3f2a2c97fe3810fa96f0"
+  version "1.2.1"
+  sha256 "1e2e22ccaf14dbeaffb7e0c28840215d07215aeded7f960554d81cada1bb7d4e"
 
   url "https://github.com/simonsruggi/MRRDock/releases/download/v#{version}/MRRDock.zip"
   name "MRRDock"
